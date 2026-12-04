@@ -43,4 +43,12 @@ I build AI-powered products **end to end** — React/Next.js frontends → Pytho
 
 ---
 
+## 📬 Contact
+
+- **Email:** kdhananjay444@gmail.com
+- **LinkedIn:** https://www.linkedin.com/in/dhananjay-kumar-singh-1b2688236/
+- **GitHub:** https://github.com/Dhananjayrv
+
+---
+
 *Open to Software Engineer / AI-Engineering roles — currently focused on building production AI systems, not just demos.*
