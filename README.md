@@ -46,7 +46,7 @@ Full-stack AI SaaS with **7-agent LangGraph pipeline** for autonomous research
 
 | Component | Technology |
 |:--|:--|
-| **Orchestration** | LangGraph 7-agent pipeline (Planner → Researchers → Critic → Reflector → Fact Checker → Writer) |
+| **Orchestration** | LangGraph 7-agent pipeline (Planner \u2192 Researchers \u2192 Critic \u2192 Reflector \u2192 Fact Checker \u2192 Writer) |
 | **API** | FastAPI + SQLAlchemy 2.0 + Alembic + Pydantic v2 |
 | **Frontend** | Next.js 15 + React 18 + TypeScript + Tailwind + shadcn/ui |
 | **Database** | PostgreSQL + pgvector + Qdrant (vector search) |
@@ -63,36 +63,60 @@ Full-stack AI SaaS with **7-agent LangGraph pipeline** for autonomous research
 
 ---
 
-#### `02.2 / ENTERPRISE RAG SYSTEM`
+#### `02.2 / NEXAAI WORKSPACE` — Unified DevOps Infrastructure
 
-**[github.com/Dhananjayrv/enterprise-rag-system](https://github.com/Dhananjayrv/enterprise-rag-system)**
+**[github.com/Dhananjayrv/NexaAI-Workspace](https://github.com/Dhananjayrv/NexaAI-Workspace)**
 
-Production-grade Retrieval-Augmented Generation platform
+Complete DevOps infrastructure for AI-powered workspace platform
 
-- **Vector Search**: Hybrid search (dense + sparse + keyword) with Qdrant
-- **Document Processing**: PDF, DOCX, PPTX, CSV, HTML parsing + semantic chunking
-- **Embeddings**: Multi-model support (OpenAI, Cohere, SentenceTransformers, BGE, E5)
-- **Evaluation**: RAGAS metrics + custom eval pipelines + human feedback loops
-- **API**: FastAPI with streaming responses + WebSocket support + rate limiting
-- **Auth**: OAuth2/OIDC + RBAC + API keys + audit logging
-- **Monitoring**: Prometheus + Grafana + LangSmith tracing + custom dashboards
+| Component | Technology |
+|:--|:--|
+| **Backend** | FastAPI, Python 3.12, uv, SQLAlchemy 2.0, Alembic |
+| **Frontend** | React 19, Vite, TypeScript, TanStack Router, shadcn/ui |
+| **Database** | PostgreSQL 16 + pgvector, 19 models, RLS |
+| **Cache/Queue** | Redis 7, Celery, Flower |
+| **Storage** | MinIO (S3-compatible) |
+| **AI/ML** | Ollama (local), OpenAI, Anthropic, Google, Groq, Mistral, Cohere |
+| **Proxy (Dev/Prod)** | Caddy (auto HTTPS) / Traefik (Let's Encrypt, mTLS) |
+| **CI/CD** | GitHub Actions (CI, CD, Security, Migration, Dependabot) |
+| **Monitoring** | Prometheus, Grafana, Loki, Alertmanager |
+| **Container** | Multi-stage Docker, non-root, health checks |
+
+**Key Features:**
+- 🔀 Unified config merging Repo A + Repo B into production-ready setup
+- 🤖 Multi-LLM support: Ollama (local), OpenAI, Anthropic, Google, Groq, Mistral, Cohere
+- 📦 Multi-stage Docker + non-root + health checks
+- 📊 Full observability: Prometheus + Grafana + Loki + Alertmanager
+- 🔒 Dev proxy (Caddy auto-HTTPS) + Prod proxy (Traefik + Let's Encrypt + mTLS)
+- 🧪 GitHub Actions: CI, CD, Security, Migration, Dependabot
 
 ---
 
-#### `02.3 / ML TRAINING & DEPLOYMENT PLATFORM`
+#### `02.3 / DOC-INTELLIGENCE` — Enterprise Document Intelligence / Advanced RAG
 
-**[github.com/Dhananjayrv/ml-training-platform](https://github.com/Dhananjayrv/ml-training-platform)**
+**[github.com/Dhananjayrv/doc-intelligence](https://github.com/Dhananjayrv/doc-intelligence)**
 
-End-to-end ML lifecycle management
+Enterprise-grade RAG platform with hybrid retrieval, citations, and evaluation
 
-- **Experiment Tracking**: MLflow + custom dashboard + artifact versioning
-- **Hyperparameter Optimization**: Optuna + Ray Tune + population-based training
-- **Model Registry**: Versioning + staging/production promotion + rollback
-- **Training**: Distributed (PyTorch DDP, DeepSpeed, FSDP) + mixed precision
-- **Serving**: Triton Inference Server + TensorRT + dynamic batching
-- **Feature Store**: Feast + online/offline stores + point-in-time correctness
-- **CI/CD**: Kubeflow Pipelines + Argo Workflows + GitOps (ArgoCD)
-- **Monitoring**: Data drift (Evidently) + model performance + business metrics
+| Feature | Description |
+|:--|:--|
+| **Multi-format Ingestion** | PDF (PyMuPDF), DOCX, TXT, MD, HTML, CSV, XLSX, JSON |
+| **Smart Chunking** | Recursive, semantic, markdown-aware, code-aware, table-aware |
+| **Hybrid Retrieval** | pgvector dense + PostgreSQL BM25 sparse with RRF fusion |
+| **Reranking** | Feature-based (dense+BM25+coverage+proximity), Cohere, cross-encoder |
+| **Citations** | Page, section, sheet row, chunk locators — clickable in UI |
+| **Grounding** | Strict/lenient modes + guardrails |
+| **Evaluation** | RAGAS metrics + custom eval + human feedback |
+| **Multi-tenancy** | RBAC + permission-aware retrieval |
+
+**Key Features:**
+- 📄 Multi-format: PDF (PyMuPDF), DOCX, TXT, MD, HTML, CSV, XLSX, JSON
+- 🧠 Smart chunking: recursive, semantic, markdown/code/table-aware
+- 🔍 Hybrid retrieval: pgvector dense + BM25 sparse + RRF fusion
+- 📊 Reranking: feature-based + Cohere + cross-encoder
+- 📌 Citations: page/section/sheet/row locators — clickable in UI
+- 🛡️ Grounding: strict/lenient modes + guardrails
+- 📈 Evaluation: RAGAS + custom metrics + human feedback
 
 ---
 
@@ -128,6 +152,6 @@ End-to-end ML lifecycle management
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1220,50:142B42,100:0B1220&height=3&section=footer" width="100%" alt="" />
 
-<sub>ENGINEERED WITH CURIOSITY · BUILT WITH PURPOSE</sub>
+<sub>ENGINEERED WITH CURIOSITY \u00b7 BUILT WITH PURPOSE</sub>
 
 </div>
