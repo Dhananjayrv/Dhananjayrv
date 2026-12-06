@@ -1,54 +1,91 @@
-# 👋 Hi, I'm Dhananjay Kumar Singh
+# Hi, I'm Dhananjay 👋
 
-**Full-Stack AI Engineer** · AWS · DevOps · CI/CD · Machine Learning & AI · Data Analytics
-
-I build AI-powered products **end to end** — React/Next.js frontends → Python/FastAPI backends → RAG & agent workflows → deployed on AWS with containerized CI/CD. Before going deep on AI engineering, I spent 3+ years as a software engineer & data analyst turning raw operational data into reliable, production-grade systems.
+**Full Stack ML Engineer** • Building intelligent research systems
 
 ---
 
-## 🚀 What I do
+## 🛠 Tech Stack
 
-| Area | What I've shipped |
-|---|---|
-| **AI / LLM** | RAG pipelines, hybrid semantic search, re-ranking, agent workflows, evaluation & monitoring |
-| **Full Stack** | React · Next.js · TypeScript · Node.js · Python/FastAPI · PostgreSQL · MongoDB · Redis |
-| **Cloud & DevOps** | AWS (EC2, S3, Lambda, RDS, CloudWatch, IAM) · Docker · GitHub Actions CI/CD · MQTT |
-| **Data & ML** | 100K+ healthcare records processed · telemetry ingestion pipelines · scikit-learn models · KPI analytics |
-
-## 💼 Highlights
-
-- **25+ cloud-connected IoT / educational platforms** deployed & owned end to end (Python, MQTT, Raspberry Pi, AWS)
-- **Enterprise contract-intelligence platform** — citation-grounded RAG + agent workflows
-- **IPO Analyzer** — 50–100 evaluations/day, <2s latency, aggregating 10+ financial sources
-- **Healthcare analytics platform** — reduced operational errors by 20% across 100K+ records
-
-## 📌 Pinned projects
-
-| Project | What it shows |
-|---|---|
-| **Enterprise Contract Intelligence** | RAG · hybrid search · re-ranking · agents · evals, on AWS + pgvector |
-| **IPO Analyzer** | Full-stack + LLM integration · Puppeteer ingestion · OpenAI/Gemini scoring |
-| **LMS Platform** | MERN · Redis caching · Socket.io real-time · JWT/RBAC · Docker · GitHub Actions CI/CD |
-| **IoT Telemetry Backend** | AWS · MQTT · telemetry ingestion · real-time monitoring |
-| **Healthcare Analytics** | Python/FastAPI · data pipelines · 100K+ records · Python & SQL |
-
-## 🛠 Stack
-
-**Frontend:** React, TypeScript, Next.js, Tailwind CSS, Redux Toolkit, React Query
-**Backend:** Python, FastAPI, Node.js, Express.js, REST APIs, microservices
-**Databases:** PostgreSQL, MongoDB, Redis, MySQL, pgvector
-**Cloud/DevOps:** AWS (EC2, S3, Lambda, RDS, CloudWatch, IAM), Docker, GitHub Actions, Linux
-**AI/ML:** RAG, LLM APIs (OpenAI, Gemini, Groq), vector search, agents, scikit-learn, prompt engineering
-**Other:** Git, Puppeteer, Postman, Swagger, Socket.io, MQTT
+**Languages:** `Python` `TypeScript` `SQL` `JavaScript`
+**ML/AI:** `PyTorch` `TensorFlow` `LangGraph` `LangChain` `SentenceTransformers` `OpenCV`
+**Backend:** `FastAPI` `Django` `SQLAlchemy` `PostgreSQL` `Redis` `Celery`
+**Frontend:** `Next.js` `React` `Tailwind CSS` `shadcn/ui` `TanStack Query`
+**Data/MLOps:** `Qdrant` `pgvector` `Docker` `Kubernetes` `GitHub Actions` `MLflow`
+**Cloud:** `AWS` `GCP` `Linux` `Nginx` `Caddy`
 
 ---
 
-## 📬 Contact
+## 🚀 Featured Projects
 
-- **Email:** kdhananjay444@gmail.com
-- **LinkedIn:** https://www.linkedin.com/in/dhananjay-kumar-singh-1b2688236/
-- **GitHub:** https://github.com/Dhananjayrv
+### 1. Multi-Agent Research Assistant (MARA) ⭐
+**[github.com/Dhananjayrv/Multi-Agent-Research-Assistant](https://github.com/Dhananjayrv/Multi-Agent-Research-Assistant)**
+
+Full-stack AI SaaS with 7-agent LangGraph pipeline for autonomous research
+
+| Component | Technology |
+|-----------|------------|
+| **Orchestration** | LangGraph 7-agent pipeline |
+| **API** | FastAPI + SQLAlchemy 2.0 + Alembic |
+| **Frontend** | Next.js 15 + React 18 + TypeScript + Tailwind |
+| **Database** | PostgreSQL + pgvector + Qdrant |
+| **Queue/Workers** | Redis + Background workers |
+| **Auth/Security** | JWT + bcrypt + Rate limiting |
+| **Deploy** | Docker + Caddy + GitHub Actions CI/CD |
+
+**Key Features:**
+- 🔍 Evidence-backed reports with inline citations `[1][2]`
+- 🤖 7 specialized agents: Planner, Web Researcher, Document Researcher, Technical Specialist, Academic Specialist, Critic, Reflector, Fact Checker, Writer
+- 📄 Document upload & RAG (PDF, DOCX, CSV, XLSX)
+- 🔄 Real-time progress tracking with TanStack Query
+- 🐳 Production-ready: Docker Compose + Caddy reverse proxy + TLS
 
 ---
 
-*Open to Software Engineer / AI-Engineering roles — currently focused on building production AI systems, not just demos.*
+### 2. Enterprise RAG System
+**[github.com/Dhananjayrv/enterprise-rag-system](https://github.com/Dhananjayrv/enterprise-rag-system)**
+
+Production-grade Retrieval-Augmented Generation platform
+
+- **Vector Search**: Hybrid search (dense + sparse + keyword) with Qdrant
+- **Document Processing**: PDF, DOCX, PPTX, CSV, HTML parsing + chunking
+- **Embeddings**: Multi-model support (OpenAI, Cohere, SentenceTransformers, BGE)
+- **Evaluation**: RAGAS metrics + custom eval pipelines
+- **API**: FastAPI with streaming responses + WebSocket support
+- **Auth**: OAuth2/OIDC + RBAC + API keys
+- **Monitoring**: Prometheus + Grafana + LangSmith tracing
+
+---
+
+### 3. ML Training & Deployment Platform
+**[github.com/Dhananjayrv/ml-training-platform](https://github.com/Dhananjayrv/ml-training-platform)**
+
+End-to-end ML lifecycle management
+
+- **Experiment Tracking**: MLflow + custom dashboard
+- **Hyperparameter Optimization**: Optuna + Ray Tune integration
+- **Model Registry**: Versioning + staging + promotion workflows
+- **Training**: Distributed training (PyTorch DDP, DeepSpeed, FSDP)
+- **Serving**: Triton Inference Server + TensorRT optimization
+- **Feature Store**: Feast + online/offline stores
+- **CI/CD**: Kubeflow Pipelines + Argo Workflows
+- **Monitoring**: Data drift detection + model performance alerts
+
+---
+
+## 📊 GitHub Stats
+
+![Stats](https://github-readme-stats.vercel.app/api?username=Dhananjayrv&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Dhananjayrv&layout=compact&theme=tokyonight&hide_border=true)
+
+---
+
+## 📫 Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/dhananjay-kumar-singh)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kdhananjay444@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Dhananjayrv)
+
+---
+
+**Location:** India 🇮🇳
+**Open to:** Full-time ML Engineering roles | Freelance AI projects | Research collaborations
